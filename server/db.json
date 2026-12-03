@@ -1,0 +1,95 @@
+{
+  "users": [
+    {
+      "id": 1796313922512,
+      "name": "Xelle",
+      "email": "xelle@gmail.com",
+      "password": "xelle05",
+      "role": "customer"
+    }
+  ],
+  "spaces": [
+    {
+      "id": 1,
+      "name": "A-01",
+      "zone": "Ground Floor",
+      "type": "Regular",
+      "status": "Reserved"
+    },
+    {
+      "id": 2,
+      "name": "A-02",
+      "zone": "Ground Floor",
+      "type": "Regular",
+      "status": "Available"
+    },
+    {
+      "id": 3,
+      "name": "A-03",
+      "zone": "Ground Floor",
+      "type": "Regular",
+      "status": "Available"
+    },
+    {
+      "id": 4,
+      "name": "B-01",
+      "zone": "Second Floor",
+      "type": "Covered",
+      "status": "Reserved"
+    },
+    {
+      "id": 5,
+      "name": "B-02",
+      "zone": "Second Floor",
+      "type": "Covered",
+      "status": "Available"
+    },
+    {
+      "id": 6,
+      "name": "P-01",
+      "zone": "Ground Floor",
+      "type": "PWD",
+      "status": "Available"
+    }
+  ],
+  "reservations": [
+    {
+      "id": 1796314025762,
+      "userId": 1796313922512,
+      "customerName": "Xelle",
+      "email": "xelle@gmail.com",
+      "spaceId": 1,
+      "spaceName": "A-01",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "status": "Declined",
+      "createdAt": "2026-12-03T16:07:05.762Z",
+      "adminNote": "This is not available yet"
+    },
+    {
+      "id": 1796314211939,
+      "userId": 1796313922512,
+      "customerName": "Xelle",
+      "email": "xelle@gmail.com",
+      "spaceId": 4,
+      "spaceName": "B-01",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "status": "Approved",
+      "createdAt": "2026-12-03T16:10:11.939Z",
+      "adminNote": "This is available slot!"
+    },
+    {
+      "id": 1796314691788,
+      "userId": 1796313922512,
+      "customerName": "Xelle",
+      "email": "xelle@gmail.com",
+      "spaceId": 6,
+      "spaceName": "P-01",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "status": "Pending",
+      "createdAt": "2026-12-03T16:18:11.788Z"
+    }
+  ]
+}
