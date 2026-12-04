@@ -6,6 +6,27 @@
       "email": "xelle@gmail.com",
       "password": "xelle05",
       "role": "customer"
+    },
+    {
+      "id": 1796318812522,
+      "name": "Arnie",
+      "email": "arnie@gmail.com",
+      "password": "prtynie",
+      "role": "customer"
+    },
+    {
+      "id": 1796349760799,
+      "name": "Judy",
+      "email": "judy@gmail.com",
+      "password": "judy05",
+      "role": "customer"
+    },
+    {
+      "id": 1796350210748,
+      "name": "nathalie",
+      "email": "nathalie@gmail.com",
+      "password": "nathalie05",
+      "role": "customer"
     }
   ],
   "spaces": [
@@ -14,7 +35,7 @@
       "name": "A-01",
       "zone": "Ground Floor",
       "type": "Regular",
-      "status": "Reserved"
+      "status": "Available"
     },
     {
       "id": 2,
@@ -49,7 +70,7 @@
       "name": "P-01",
       "zone": "Ground Floor",
       "type": "PWD",
-      "status": "Available"
+      "status": "Reserved"
     }
   ],
   "reservations": [
@@ -88,8 +109,34 @@
       "spaceName": "P-01",
       "date": "2026-12-04",
       "time": "09:00",
+      "status": "Approved",
+      "createdAt": "2026-12-03T16:18:11.788Z",
+      "adminNote": "This is available slot!"
+    },
+    {
+      "id": 1796318883585,
+      "userId": 1796318812522,
+      "customerName": "Arnie",
+      "email": "arnie@gmail.com",
+      "spaceId": 5,
+      "spaceName": "B-02",
+      "date": "2026-12-05",
+      "time": "09:00",
       "status": "Pending",
-      "createdAt": "2026-12-03T16:18:11.788Z"
+      "createdAt": "2026-12-03T17:28:03.585Z"
+    },
+    {
+      "id": 1796349810415,
+      "userId": 1796349760799,
+      "customerName": "Judy",
+      "email": "judy@gmail.com",
+      "spaceId": 6,
+      "spaceName": "P-01",
+      "date": "2026-12-04",
+      "time": "09:00",
+      "status": "Declined",
+      "createdAt": "2026-12-04T02:03:30.415Z",
+      "adminNote": "This is not yet available "
     }
   ]
 }

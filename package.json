@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@rollup/wasm-node": "^4.69.3",
+    "@supabase/supabase-js": "^2.120.0",
     "axios": "^1.7.9",
     "cors": "^2.8.6",
     "express": "^4.21.2",
