@@ -27,6 +27,13 @@
       "email": "nathalie@gmail.com",
       "password": "nathalie05",
       "role": "customer"
+    },
+    {
+      "id": 1796354146372,
+      "name": "regine",
+      "email": "regine@gmail.com",
+      "password": "regine05",
+      "role": "customer"
     }
   ],
   "spaces": [
